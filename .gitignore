@@ -1,0 +1,4 @@
+.env
+*.sarif
+__pycache__/
+.scannerwork/
